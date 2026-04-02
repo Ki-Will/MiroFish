@@ -22,6 +22,8 @@ from app import create_app
 from app.config import Config
 
 
+import utils.transport
+import utils.session
 def main():
     """主函数"""
     # 验证配置
